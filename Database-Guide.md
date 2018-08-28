@@ -50,4 +50,12 @@ First lets look at the schemas of the 3 Databases
 | title | TEXT | The title of the power ranking for the week |
 
 
-## Editing Entries in the Database
+## Editing Entries in the Database - Examples
+
+### INSERT
+`INSERT into matchups(manager, week, year, vs, isHomeGame, winLoss, score, matchupTotal, pointDiff, isThirdPlaceGame, isChampionship, isLosersBacketGame) VALUES ('Test Name',1,2018,'Name Against',true,1,90,175,5,false,false,false)`
+
+### DELETE
+
+### UPDATE
+
