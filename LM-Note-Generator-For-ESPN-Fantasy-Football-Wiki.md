@@ -1,3 +1,3 @@
 ## Useful Links
-* [Getting Started](GettingStarted)
+* [Getting Started](Getting%20Started)
 * [Options Guide](options)
