@@ -1,5 +1,5 @@
-# Installation
+## Installation
 
-# Initial League Setup
+## Initial League Setup
 
-# Personalization
+## Personalization
