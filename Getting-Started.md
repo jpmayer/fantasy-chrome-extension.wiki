@@ -1,3 +1,5 @@
-# Getting Started
+# Installation
 
-Some guide here
+# Initial League Setup
+
+# Personalization
