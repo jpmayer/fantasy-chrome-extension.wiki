@@ -56,6 +56,9 @@ First lets look at the schemas of the 3 Databases
 `INSERT into matchups(manager, week, year, vs, isHomeGame, winLoss, score, matchupTotal, pointDiff, isThirdPlaceGame, isChampionship, isLosersBacketGame) VALUES ('Test Name',1,2018,'Name Against',true,1,90,175,5,false,false,false)`
 
 ### DELETE
+`DELETE FROM matchups WHERE year = 2013`
 
 ### UPDATE
-
+`UPDATE matchups
+SET manager = REPLACE(manager,'Old Name','New Name')
+WHERE year = 2013`
