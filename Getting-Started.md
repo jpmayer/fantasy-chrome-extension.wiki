@@ -17,6 +17,6 @@ Many personalization options have been added to make the generated content just 
 * Show/Hide team names in the power rankings
 * Show/Hide team pictures in the power rankings
 * Override team pictures in the power rankings (make your Sacko a piece a shit!)
-* [An option for advanced database manipulation is also available for more advanced users/leagues](Database%20Options)
+* [An option for advanced database manipulation is also available for more advanced users/leagues](Database%20Guide)
 
 Learn more about these personalization options on the [Options page](Options%20Guide)
