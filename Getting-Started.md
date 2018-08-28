@@ -9,6 +9,14 @@ Install via the Chrome Extensions
 Instructions in the repo [README](https://github.com/jpmayer/fantasy-chrome-extension/blob/master/README.md)
 
 ## Initial League Setup
+1. Navigate to your ESPN Fantasy Football League Home page (this is where the LM Note is posted by the league commissioner)
+2. Make sure you are viewing the current year
+3. Click the LM Note Generator For ESPN Fantasy Football chrome extension icon in the upper right of the browser toolbar
+4. Click the 'Update' button to pull your league history
+5. On completion, your league database is now setup and you can produce the Leader Board, Record Book and Power Rankings as long as your league is not brand new. If it is brand new, then you will only be able to generate a Power Ranking until at least one match week has completed.
+6. Open up the LM Note Generator For ESPN Fantasy Football options by right clicking the toolbar icon and choosing 'Options'
+7. Make sure your league is selected in the picker at the top of the options form
+8. Personalize your league with the options provided
 
 ## Personalization
 
