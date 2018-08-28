@@ -1,4 +1,5 @@
 ## Question and Answers
 
 * How come my generated power rankings don't have team pictures showing?
+
   * Because the setting to show them is not currently selected from the options page for your league. This is turned off by default because the snapshot functionality does not work with images hosted on separate URLs (in technical terms this is a CORs issue). In order to show the team pictures, the automatic image generation will have to be turned off and you will have to manually screenshot/screencap the power ranking once it is generated. To change this option, open the extension options, make sure your league is selected in the top right hand dropdown, go to Power Ranking Options and choose to 'Show Team Pictures' - The next time you generate your rankings, you will have the team pictures show up. 
