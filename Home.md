@@ -4,4 +4,4 @@
 * [Example Gallery](Example%20Gallery)
 * [Troubleshooting](Troubleshooting)
 * [Frequently Asked Questions](Frequently%20Asked%20Questions)
-* [SQL Templates](SQL%20Templates)
+* [Database Guide](Database%20Guide)
