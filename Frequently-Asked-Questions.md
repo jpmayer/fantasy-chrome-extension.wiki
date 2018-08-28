@@ -17,6 +17,6 @@
 
   * This kind of situation is why the Advanced Option database scripting is available. Carefully construct INSERT statements for every manager for that week and run the script in the extension options page.
 
-* ****We had a manager change halfway through the season and now the leader board is attributing all the games from the season to the new owner, how do we get the old owner back in the record book?****
+* ****We had a manager change halfway through the season and now the leader board is attributing all the games from the season to the new owner, how do we get the old owner back in the records?****
 
   * This kind of situation is why the Advanced Option database scripting is available. Carefully construct UPDATE statements that REPLACE the old manager name with the new one (make sure to go off of what their ESPN account says as that is what is saved in the database) for the timeframe that is wrong
