@@ -1,10 +1,10 @@
 ## Installation
 
-### For personal use
+#### For personal use
 
 Install via the Chrome Extensions
 
-### For development
+#### For development
 
 Instructions in the repo [README](https://github.com/jpmayer/fantasy-chrome-extension/blob/master/README.md)
 
