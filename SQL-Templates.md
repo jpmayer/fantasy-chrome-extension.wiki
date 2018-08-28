@@ -49,9 +49,5 @@ First lets look at the schemas of the 3 Databases
 | description | TEXT | The manager's power ranking description/comments for the week |
 | title | TEXT | The title of the power ranking for the week |
 
-## Column Key Meanings
-The schemas above list out the columns, but its possible the keys are not intuitive, use this guide to determine what the key corresponds to
-
-
 
 ## Editing Entries in the Database
