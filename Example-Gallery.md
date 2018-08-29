@@ -1,5 +1,8 @@
 ## Leader Board Examples
 
+#### ****Default Settings****
+![Default](https://i.imgur.com/MMUsAzV.png)
+
 #### ****Custom Average Line Text and Custom Last Place Title****
 ![Leaderboard Custom Sacko And Average Line](https://i.imgur.com/lL5wIC6.png)
 
