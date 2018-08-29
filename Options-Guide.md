@@ -1,3 +1,10 @@
+
+***
+
+Make sure that the league for which you are trying to change settings for is selected in the league picker in the upper right hand corner of the options form.
+
+***
+
 ## Manager Options
 
 * Ability to change the display name for the managers in the league. This will not change the entries in the database, but instead just maps those to a display string that will show up in the extension popup and generated content
