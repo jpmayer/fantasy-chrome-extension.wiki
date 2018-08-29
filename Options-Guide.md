@@ -37,6 +37,8 @@
 * Show Team Pictures
   * If you want team pictures to be displayed in the power ranking, enable this option.
   * ****Enabling this option will cause the image generation for the power ranking to not work, you will instead have to manually screencap / screenshot the generated power ranking****
+* Manually Override Pictures
+  * If you want to show images that arent the ESPN team logos, you can insert your own image urls here to display
 
 ## Advanced Options
 
