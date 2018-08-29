@@ -10,7 +10,7 @@
   * The url should being with: http://games.espn.com/ffl/leagueoffice
 
 * ****The options told me to go update my league database, but after running it the message isn't going away?****
-  * First, check that the last updated value in the extension popup is not never.
+  * First, check that the last updated value in the extension popup is not never, if it is that means the database update did not work, try running it again.
   * If thats not the issue, then its likely that you haven't closed and reopened the options tab since uploading the database. The leagues are queried for when the page loads. Try closing and reopening the extension options page. If this still fails, close the page. Open the extension, delete the database and try uploading again.
 
 * ****How come some teams have more games played then others in the All Time Leader board?****
