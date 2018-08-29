@@ -17,6 +17,9 @@
 #### ****Record Book with No Override****
 ![Record Book Default](https://i.imgur.com/XDUjJMB.png)
 
+#### ****Record Book with Options Override****
+![Record Book Override](https://i.imgur.com/S7ihlNc.png)
+
 ## Power Ranking Examples
 
 #### ****Default No Team Pictures****
