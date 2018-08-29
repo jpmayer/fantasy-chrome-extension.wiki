@@ -9,6 +9,10 @@
   * You have to be on the League Home page for the extension to work.
   * The url should being with: http://games.espn.com/ffl/leagueoffice
 
+* ****The options told me to go update my league database, but after running it the message isn't going away?
+  * First, check that the last updated value in the extension popup is not never.
+  * If thats not the issue, then its likely that you haven't closed and reopened the options tab since uploading the database. The leagues are queried for when the page loads. Try closing and reopening the extension options page. If this still fails, close the page. Open the extension, delete the database and try uploading again.
+
 * ****How come some teams have more games played then others in the All Time Leader board?****
 
   * This is because of the playoffs. Even if you count all the loser bracket games, the playoffs will most likely have BYEs in it. A BYE is not counted since it is not a win, loss or draw. If you do not count loser bracket games, then teams the consistently make the playoffs will tend to pull away from the pack in total games played.
