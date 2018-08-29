@@ -1,7 +1,7 @@
 
 ***
 
-Make sure that the league for which you are trying to change settings for is selected in the league picker in the upper right hand corner of the options form.
+****Make sure that the league for which you are trying to change settings for is selected in the league picker in the upper right hand corner of the options form.****
 
 ***
 
