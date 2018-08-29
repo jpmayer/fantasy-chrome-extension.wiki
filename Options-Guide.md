@@ -9,6 +9,8 @@
 
 * Ability to change the display name for the managers in the league. This will not change the entries in the database, but instead just maps those to a display string that will show up in the extension popup and generated content
 
+![Manager Options](https://i.imgur.com/u47UAUU.png)
+
 ## Leader Board Options
 
 * Track Losers' Bracket Games
@@ -26,9 +28,13 @@
 * Manually Override Last Place
   * By default the last place title is given to the regular season's lowest record (with points scored as a tiebreaker), this allows you to choose any manager to be last place for any particular year giving leagues the freedom to choose last place with however they actually decide it.
 
+![Leader Board Options](https://i.imgur.com/i6nY9KS.png)
+
 ## Record Book Options
 
 * Unfortunately the record book is driven by an API that ESPN apparently only supports for the current and previous seasons. So any older years in your league wont be represented in the record book by default. This form gives the opportunity to record any records that happened in previous seasons so they still are counted in calculating records.
+
+![Record Book Options](https://i.imgur.com/n3GoZOK.png)
 
 ## Power Ranking Options
 
@@ -40,6 +46,10 @@
 * Manually Override Pictures
   * If you want to show images that arent the ESPN team logos, you can insert your own image urls here to display
 
+![Power Ranking Options](https://i.imgur.com/YkGhZ7H.png)
+
 ## Advanced Options
 
 * [Database manipulation for advanced users only.](Database%20Guide)
+
+![Advance Options](https://i.imgur.com/s1Ke3D9.png)
