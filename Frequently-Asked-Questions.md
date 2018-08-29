@@ -2,7 +2,7 @@
 
 * ****Do I need to be a commissioner (league manager) to use the extension?****
 
-  * No. Anyone can use the extension to generate content for the league. You do not even have to be a member of the league. The only requirement is that the league is set to public.
+  * No. Anyone can use the extension to generate content for the league. You do not even have to be a member of the league. The only requirement is that the league is set to public. Only a league manager / commissioner will be able to set the league note however. You can still send the generated pictures through email / group chat / facebook/ etc.
 
 * ****Will this work on a private league?****
 
