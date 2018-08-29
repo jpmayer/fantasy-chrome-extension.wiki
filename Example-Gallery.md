@@ -14,7 +14,8 @@
 
 ## Record Book Examples
 
-TODO
+#### ****Record Book with No Override****
+![Record Book Default](https://i.imgur.com/XDUjJMB.png)
 
 ## Power Ranking Examples
 
