@@ -1,9 +1,9 @@
 ## Leader Board Examples
 
-####****Custom Average Line Text and Custom Last Place Title****
+#### ****Custom Average Line Text and Custom Last Place Title****
 ![Leaderboard Custom Sacko And Average Line](https://i.imgur.com/lL5wIC6.png)
 
-####****Average Line Hidden****
+#### ****Average Line Hidden****
 ![Leaderboard Average Line Hidden](https://i.imgur.com/tw1DXFg.png)
 
 ## Record Book Examples
@@ -12,14 +12,14 @@ TODO
 
 ## Power Ranking Examples
 
-####****Default No Team Pictures****
+#### ****Default No Team Pictures****
 ![Default - No Pictures](https://i.imgur.com/cmRSUpR.png)
 
-####****With ESPN Team Pictures****
+#### ****With ESPN Team Pictures****
 ![ESPN Pictures](https://i.imgur.com/zmUbM89.png)
 
-####****With Custom Team Pictures****
+#### ****With Custom Team Pictures****
 ![Custom Pictures](https://i.imgur.com/eWdOfzD.png)
 
-####****Trending populated example****
+#### ****Trending populated example****
 ![With Trending](https://i.imgur.com/k1CSiCb.png)
