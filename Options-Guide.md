@@ -28,7 +28,7 @@
 * Manually Override Last Place
   * By default the last place title is given to the regular season's lowest record (with points scored as a tiebreaker), this allows you to choose any manager to be last place for any particular year giving leagues the freedom to choose last place with however they actually decide it.
 
-![Leader Board Options](https://i.imgur.com/i6nY9KS.png)
+![Leader Board Options](https://i.imgur.com/BK6o5J1.png)
 
 ## Record Book Options
 
