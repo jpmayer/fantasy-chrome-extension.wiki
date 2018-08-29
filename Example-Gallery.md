@@ -9,6 +9,9 @@
 #### ****Average Line Hidden****
 ![Leaderboard Average Line Hidden](https://i.imgur.com/tw1DXFg.png)
 
+#### ****Icon Collapse Option****
+![Icon Collapse](https://i.imgur.com/requDTT.png)
+
 ## Record Book Examples
 
 TODO
