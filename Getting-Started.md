@@ -2,7 +2,7 @@
 
 #### For personal use
 
-Install via the Chrome Extensions
+[Install via the Chrome Extensions](https://chrome.google.com/webstore/detail/lm-note-generator-for-esp/ahcblhpcealjpkmndgmkdnebbjakicno)
 
 #### For development
 
