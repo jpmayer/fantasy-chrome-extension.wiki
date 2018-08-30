@@ -14,4 +14,4 @@
 * [Old Python Project](https://github.com/jpmayer/fantasy)
 
 
-#### If you love the extension, consider buying us a beer: [Donate](paypal.me/pools/c/87rqtCALa5)
+#### If you love the extension, consider buying us a beer: [Donate](http://paypal.me/pools/c/87rqtCALa5)
